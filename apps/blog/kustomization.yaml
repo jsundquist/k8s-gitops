@@ -10,5 +10,5 @@ resources:
 # It has no effect until deployment.yaml references this image name.
 images:
   - name: ghcr.io/jsundquist/jsundquist.github.io
-    newTag: 899b376-110
-    digest: sha256:029a7579dc00fffcafe51985ec5f203627299eaa164beecd207293de0ecee883
+    newTag: 20dae1e-111
+    digest: sha256:85abfcd51270feb941427e12317c93ba6297cbb2966a023bb4a09066035cce0d
